@@ -22,6 +22,6 @@
 <rect x="27" y="28" width="458" height="456" rx="110" fill="url(#background)"/>
 <path d="M218 91 C294 72 382 105 416 237" fill="none" stroke="url(#topArc)" stroke-width="16" stroke-linecap="round"/>
 <path d="M121 288 C132 366 198 410 281 414" fill="none" stroke="url(#bottomArc)" stroke-width="16" stroke-linecap="round"/>
-<path d="M222 156 Q233 151 246 160 L331 211 Q348 222 331 233 L246 286 Q222 301 222 276 L222 169 Q222 160 222 156Z" fill="url(#play)"/>
-<text x="256" y="326" text-anchor="middle" fill="#fff" font-family="Arial Black,Arial,Helvetica,sans-serif" font-size="204" font-weight="900" letter-spacing="-13">SC</text>
+<path d="M220 155 Q230 149 241 157 L305 245 Q319 257 305 269 L241 357 Q220 371 220 348 L220 166 Q220 156 220 155 Z" fill="url(#play)"/>
+<text x="256" y="326" text-anchor="middle" fill="#fff" font-family="DejaVu Sans,sans-serif" font-size="184" font-weight="900" letter-spacing="-14" stroke="#fff" stroke-width="8" stroke-linejoin="round" paint-order="stroke">SC</text>
 </svg>
